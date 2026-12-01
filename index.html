@@ -114,6 +114,19 @@ table.pr th{background:var(--ink);color:#fff}
 .pills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
 .pills li{border:2px solid var(--green);padding:6px 14px;border-radius:99px;font-weight:700}
 .ebauche{background:var(--fox);color:#1a0d02;text-align:center;font-weight:700;font-size:15px;padding:8px 12px}
+
+.price{display:grid;gap:10px;margin:14px 0 6px}
+.price>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:8px}
+.price span{color:var(--mute);font-size:16px}
+.price b{font-size:22px}
+.price .after{border:0;background:var(--green);color:#fff;padding:14px 16px;border-radius:6px}
+.price .after span{color:#d5e8dc}
+.price .after b{font-size:34px;color:#fff}
+.aidg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:28px}
+.aidc{background:#15201a;border-top:5px solid var(--fox);padding:20px;border-radius:0 0 6px 6px;color:#d5dfd8}
+.aidc b{display:block;color:#fff;font-size:21px;margin-bottom:6px}
+.aidc p{margin:0;font-size:16px}
+.aidc em{font-style:normal;color:var(--fox);font-weight:800}
 </style></head><body>
 <div class="ebauche">Ébauche : visuels, prix et photos provisoires</div>
 <header class="top"><div class="wrap bar"><a class="logo" href="#accueil" style="color:#fff;text-decoration:none"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#0C1210" stroke="#2a3a31"/><path d="M9 7 23.5 18.5 32 15 40.5 18.5 55 7 52.5 30 32 57 11.5 30Z" fill="#DE7A32"/></svg>RENARD FRÉDÉRIC</a>
@@ -127,16 +140,22 @@ table.pr th{background:var(--ink);color:#fff}
 <a class="btn p" href="tel:+33627193000">Appeler pour un devis gratuit</a><a class="btn s" href="#isolation">Isolation RGE</a>
 <div class="proof"><span><b>RGE Qualibat</b> n° 187342</span><span><b>Depuis 2000</b></span><span><b>Devis gratuit</b></span></div>
 </div></div><div class="stripe"></div>
+<section class="rgeteaser"><div class="wrap"><div class="row"><div class="big">RGE</div><div>
+<h2>Artisan RGE : des aides que beaucoup de clients ignorent</h2>
+<p>Certificat Qualibat n° 187342, trois qualifications isolation. Grâce à ce certificat, vos travaux d’isolation peuvent ouvrir droit à une prime, à un prêt sans intérêts et à une TVA réduite. Je vous dis ce à quoi vous avez droit dès le devis.</p>
+<a class="btn p" href="#isolation">Voir ce que ça vous fait gagner</a></div></div><div class="aidg">
+<div class="aidc"><b>Prime CEE</b><p>Versée par les fournisseurs d’énergie pour les travaux faits par un artisan RGE. <em>Sans condition de revenus.</em></p></div>
+<div class="aidc"><b>Éco-prêt à taux zéro</b><p>Financez votre reste à charge <em>sans intérêts</em> : jusqu’à 15 000 € pour un geste, 30 000 € pour deux gestes, 50 000 € en rénovation d’ampleur.</p></div>
+<div class="aidc"><b>TVA à 5,5 %</b><p>Au lieu de 20 % sur la main-d’œuvre et les matériaux, pour les travaux d’amélioration énergétique d’un logement de plus de 2 ans.</p></div>
+<div class="aidc"><b>MaPrimeRénov’</b><p>Éligible dans le cadre d’une <em>rénovation d’ampleur</em>, avec un accompagnateur agréé. Elle ne finance plus l’isolation seule depuis le 1er septembre 2026.</p></div>
+</div>
+<p style="font-size:14px;color:#9fb3a7;margin:14px 0 0">MaPrimeRénov’, primes CEE et éco-prêt à taux zéro exigent un artisan RGE. Montants selon votre situation et la réglementation en vigueur.</p></div></section>
 <section><div class="wrap"><h2>Trois métiers, un seul interlocuteur</h2><p class="lead">Fini les artisans à coordonner : l’enchaînement plâtre, peinture, menuiserie est réglé par la même entreprise.</p>
 <div class="mgrid">
 <a class="mc" href="#platrerie"><h3>Plâtrerie</h3><p>Cloisons, doublages, faux plafonds.</p><b>Voir la page</b></a>
 <a class="mc" href="#peinture"><h3>Peinture</h3><p>Intérieur, extérieur, finitions.</p><b>Voir la page</b></a>
 <a class="mc" href="#menuiserie"><h3>Menuiserie</h3><p>Pose et agencement.</p><b>Voir la page</b></a>
 </div></div></section>
-<section class="rgeteaser"><div class="wrap"><div class="row"><div class="big">RGE</div><div>
-<h2>Vos travaux d’isolation peuvent être aidés</h2>
-<p>Certificat Qualibat n° 187342, trois qualifications isolation. Testez où votre maison perd sa chaleur et ce que ça coûte à corriger.</p>
-<a class="btn p" href="#isolation">Découvrir la maison</a></div></div></div></section>
 <section><div class="wrap"><h2>Réalisations</h2><p class="lead">Photos de chantiers à venir.</p>
 <div class="photos"><div class="ph">Cloisons, Chambéry</div><div class="ph">Isolation, Aix-les-Bains</div><div class="ph">Peinture, Le Bourget-du-Lac</div><div class="ph">Menuiserie, Albertville</div></div></div></section>
 <section style="background:var(--card)"><div class="wrap"><h2>Zone d’intervention</h2><p class="lead">Chambéry et 50 km autour.</p>
@@ -185,8 +204,13 @@ table.pr th{background:var(--ink);color:#fff}
 <p id="what" style="margin:14px 0 8px"></p>
 <span class="code" id="code"></span>
 <div class="calc"><label for="m2">Surface</label><input id="m2" type="number" min="5" max="500" value="60" inputmode="numeric"><span>m²</span></div>
-<div class="res" id="res"></div>
-<small>Estimation avant aides, prix de démonstration. Les aides éventuelles sont déduites au devis.</small>
+<div class="price">
+<div><span>Prix des travaux TTC (TVA 5,5 %)</span><b id="res"></b></div>
+<div><span>Prime CEE estimée</span><b id="cee"></b></div>
+<div class="after"><span>Reste à charge estimé</span><b id="res2"></b></div>
+</div>
+<small id="tvasave"></small>
+<small>Estimation avec prix de démonstration. Prime CEE variable selon le fournisseur et votre situation. Financable à 0 % avec l’éco-prêt.</small>
 </div></div></div></section>
 
 <section class="cert"><div class="wrap">
@@ -202,14 +226,21 @@ table.pr th{background:var(--ink);color:#fff}
 <p class="verif">Vérifiez dans l’annuaire officiel des entreprises RGE avec le nom « Renard Frédéric » ou le SIRET 847 973 401 00023.</p>
 </div></div></div></section>
 
+<section class="rgeteaser"><div class="wrap"><h2>Les aides auxquelles vous avez droit</h2><p style="color:#b9c8bf;max-width:36em;margin:0 0 6px">Parce que mes travaux d’isolation sont faits par un artisan RGE, vous pouvez cumuler plusieurs aides. Je vous les présente dès le devis.</p><div class="aidg">
+<div class="aidc"><b>Prime CEE</b><p>Versée par les fournisseurs d’énergie pour les travaux faits par un artisan RGE. <em>Sans condition de revenus.</em></p></div>
+<div class="aidc"><b>Éco-prêt à taux zéro</b><p>Financez votre reste à charge <em>sans intérêts</em> : jusqu’à 15 000 € pour un geste, 30 000 € pour deux gestes, 50 000 € en rénovation d’ampleur.</p></div>
+<div class="aidc"><b>TVA à 5,5 %</b><p>Au lieu de 20 % sur la main-d’œuvre et les matériaux, pour les travaux d’amélioration énergétique d’un logement de plus de 2 ans.</p></div>
+<div class="aidc"><b>MaPrimeRénov’</b><p>Éligible dans le cadre d’une <em>rénovation d’ampleur</em>, avec un accompagnateur agréé. Elle ne finance plus l’isolation seule depuis le 1er septembre 2026.</p></div>
+</div>
+<p style="font-size:14px;color:#9fb3a7;margin:14px 0 0">MaPrimeRénov’, primes CEE et éco-prêt à taux zéro exigent un artisan RGE. Montants selon votre situation et la réglementation en vigueur.</p></div></section>
 <section><div class="wrap">
 <h2>Avec ou sans RGE, la facture change</h2>
-<p class="lead">Pour que MaPrimeRénov’ ou les primes CEE soient versées, l’entreprise doit être RGE à la date des travaux.</p>
+<p class="lead">Pour toucher les primes CEE, l’éco-prêt à taux zéro ou MaPrimeRénov’, l’entreprise doit être RGE à la date des travaux.</p>
 <div class="vs">
-<div class="no"><h3>Entreprise non RGE</h3><ul><li>Aucune aide versée</li><li>Aucun contrôle technique</li><li>Vous payez 100 % des travaux</li></ul></div>
-<div class="yes"><h3>Renard Frédéric</h3><ul><li>MaPrimeRénov’ possible</li><li>Primes CEE possibles</li><li>TVA réduite à 5,5 % sur l’éligible</li><li>Justificatifs fournis pour votre dossier</li></ul></div>
+<div class="no"><h3>Entreprise non RGE</h3><ul><li>Pas de prime CEE</li><li>Pas d’éco-prêt à taux zéro</li><li>Pas de MaPrimeRénov’</li><li>Vous payez les travaux au prix fort</li></ul></div>
+<div class="yes"><h3>Renard Frédéric, RGE</h3><ul><li>Prime CEE possible</li><li>Éco-prêt à taux zéro possible</li><li>MaPrimeRénov’ en rénovation d’ampleur</li><li>TVA réduite à 5,5 %</li></ul></div>
 </div>
-<p class="note">Les aides dépendent de vos revenus, de votre logement et de la réglementation en vigueur.</p>
+<p class="note">Les aides dépendent de votre logement, de vos revenus pour certaines et de la réglementation en vigueur. Depuis le 1er septembre 2026, MaPrimeRénov’ ne finance plus l’isolation seule : elle reste possible en rénovation d’ampleur.</p>
 </div></section>
 
 <section style="background:var(--card)"><div class="wrap">
@@ -235,16 +266,24 @@ table.pr th{background:var(--ink);color:#fff}
 <div class="call"><a href="tel:+33627193000">Appeler</a><a href="#isolation">Isolation RGE</a></div>
 <script>
 const D={
-toit:{p:"25–30 %",w:"Toit et combles : c’est la première fuite. Un soufflage de combles se fait en une à deux journées.",c:"4131D114 · 4131D111",lo:20,hi:35,m:60},
-murs:{p:"20–25 %",w:"Murs : doublage isolant par l’intérieur, avec finition plâtre prête à peindre.",c:"4131D111",lo:40,hi:65,m:40},
-sol:{p:"7–10 %",w:"Plancher bas : sol de cave, garage ou vide sanitaire, pour des pieds enfin au chaud.",c:"4131D115",lo:30,hi:45,m:30}};
+toit:{p:"25–30 %",w:"Toit et combles : c’est la première fuite. Un soufflage de combles se fait en une à deux journées.",c:"4131D114 · 4131D111",lo:20,hi:35,c0:10,c1:20,m:60},
+murs:{p:"20–25 %",w:"Murs : doublage isolant par l’intérieur, avec finition plâtre prête à peindre.",c:"4131D111",lo:40,hi:65,c0:10,c1:18,m:40},
+sol:{p:"7–10 %",w:"Plancher bas : sol de cave, garage ou vide sanitaire, pour des pieds enfin au chaud.",c:"4131D115",lo:30,hi:45,c0:7,c1:12,m:30}};
 let k="toit";
 const $=id=>document.getElementById(id);
 function fmt(n){try{return n.toLocaleString("fr-FR")}catch(e){return String(n)}}
 function render(){
  const d=D[k];$("pct").textContent=d.p;$("what").textContent=d.w;$("code").textContent="Qualification "+d.c;
  let s=parseFloat($("m2").value);if(!(s>0))s=0;
- $("res").textContent=s?fmt(Math.round(s*d.lo))+" à "+fmt(Math.round(s*d.hi))+" €":"–";
+ const T=1.055,r=n=>fmt(Math.round(n/10)*10);
+ if(!s){["res","cee","res2","tvasave"].forEach(i=>$(i).textContent="");}
+ else{
+  $("res").textContent=r(s*d.lo*T)+" à "+r(s*d.hi*T)+" €";
+  $("cee").textContent="− "+r(s*d.c0)+" à "+r(s*d.c1)+" €";
+  const mid=s*(d.lo+d.hi)/2,tva=mid*(1.2-T),reste=mid*T-s*(d.c0+d.c1)/2;
+  $("res2").textContent="≈ "+r(Math.max(reste,0))+" €";
+  $("tvasave").textContent="Dont environ "+r(tva)+" € d’économie grâce à la TVA à 5,5 % au lieu de 20 %.";
+ }
  document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k));
  document.querySelectorAll(".zone").forEach(z=>z.setAttribute("fill-opacity",z.dataset.k===k?"1":".45"));
 }
